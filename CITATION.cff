@@ -3,7 +3,7 @@ title: >-
   Tattvasaṅgrahapañjikā chapter 17 (pratyakṣalakṣaṇaparīkṣā):
   TEI-Encoded Reference Dataset
 message: >-
-  If you use this dataset or code, please cite it using the
+  If you use this dataset, please cite it using the
   metadata from this file.
 type: dataset
 authors:
@@ -14,21 +14,20 @@ authors:
 repository-code: 'https://github.com/yulhuicho/TSP-17-TEI'
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.21321381
+    value: 10.5281/zenodo.24862639
     description: Zenodo archive of the TEI XML and schema (this version)
 abstract: >-
   A TEI/XML encoding of the 17th chapter of
   Kamalaśīla's Tattvasaṅgrahapañjikā (kārikās 1212–1360),
-  with reproducible visualizations of the debate structure
-  and the text-reuse and mention network. Includes semantic annotations for
+  encoding its debate structure, text reuse and mentions,
+  together with the project schema (ODD and RELAX NG). Includes semantic annotations for
   74 instances of text reuse (q elements) and 122 referring
   strings (rs elements) for persons, groups, and works
   (including pronominal substitutes), along with 17 registered
   scholars, 12 philosophical schools, and 16 registered source
   texts and manuscript witnesses (with an additional 2 secondary
   scholarship entries). 64 app elements record variant
-  readings between the two editions. Includes four Jupyter notebooks reproducing
-  the figures used in the accompanying dissertation.
+  readings between the two editions.
 keywords:
   - TEI
   - Digital Humanities
@@ -39,5 +38,5 @@ keywords:
   - Kamalaśīla
   - Śāntarakṣita
 license: CC-BY-4.0
-version: 2.0.0
-date-released: '2026-07-12'
+version: 2.1.0
+date-released: '2026-12-05'
