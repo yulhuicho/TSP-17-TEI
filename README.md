@@ -9,7 +9,7 @@ and referring strings for persons, schools, and works. This release contains
 the data file and its schema.
 
 **Author**: Yulhui Cho · yulhuicho@gmail.com
-**Version**: 2.1.0 · **Released**: 2026-12-05
+**Version**: 2.2.1 · **Released**: 2027-01-02
 **License**: [CC BY 4.0](LICENSE)
 
 ---
@@ -19,7 +19,7 @@ the data file and its schema.
 ```
 .
 ├── data/
-│   └── TSP-17-tei-v2.1.0.xml       TEI-encoded text (kārikās 1212–1360)
+│   └── TSP-17-tei-v2.2.1.xml       TEI-encoded text (kārikās 1212–1360)
 ├── schema/
 │   ├── TSP-17-schema.odd           TEI ODD schema (source; defines encoding conventions)
 │   └── TSP-17-schema.rng           RELAX NG + Schematron generated from the ODD (for validation)
@@ -114,7 +114,7 @@ If you use this data, please cite as:
 
 > Cho, Yulhui. (2026). *Tattvasaṅgrahapañjikā chapter 17
 > (pratyakṣalakṣaṇaparīkṣā): TEI-Encoded Reference Dataset*
-> (Version 2.1.0) [Dataset]. Zenodo.
+> (Version 2.2.1) [Dataset]. Zenodo.
 > https://doi.org/10.5281/zenodo.24862639
 
 A machine-readable [`CITATION.cff`](CITATION.cff) is included for automatic

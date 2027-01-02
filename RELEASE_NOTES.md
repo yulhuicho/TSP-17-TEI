@@ -1,3 +1,40 @@
+# v2.2.1 — 2027-01-02
+
+Completion of the attitude annotation in the TEI/XML edition of *Tattvasaṅgrahapañjikā*
+chapter 17. The Sanskrit text, the pointers and the schema are unchanged from v2.2.0.
+
+## Data (`data/TSP-17-tei-v2.2.1.xml`)
+
+- **Attitude**: `@ana` supplied on the 15 `<rs>` and 2 `<q>` that lacked it; every `<rs>` (122)
+  and `<q>` (74) in the body now carries one.
+  - `critical` (10): *parair* TS 1212 (Vaiśeṣika); *bhavatāṃ* ad TS 1269 (Bauddha, within Sumati's
+    pūrvapakṣa); *parair* TS 1294 and its pratīka (Mīmāṃsā); *bhāviviktādayo* ad TS 1306;
+    *eke* TS 1312 and *eka* in its pratīka (Bauddha); the quotation *yadi pramāṇaphalayor bhedo …*
+    ad TS 1344; *kaumārilam* ad TS 1349–1350; *ye* ad TS 1358–1360 (Bauddha).
+  - `authoritative` (3): the reuse of PV 3.294a in TS 1312; *ācāryasya* ad TS 1323 (Dignāga);
+    the internal reference *sarvajñasiddhau* ad TS 1341–1342.
+  - `affirmative` (2): *bauddhasya* ad TS 1270; *asmābhis* ad TS 1331–1338.
+  - `neutral` (2): *bhavatām* ad TS 1298–1299 and *bhavatāṃ* ad TS 1314–1319, where an opponent
+    appeals to what the Buddhist addressee himself accepts.
+- **Attitude revised**: the quotation of VP 3.1.12 ad TS 1225 (*jātau padārthe …*) changed from
+  `authoritative` to `affirmative`, in line with the other two Bhartṛhari quotations; *sa* (Sumati)
+  ad TS 1264–1266 changed from `neutral` to `critical`, in line with *tasya* in the same passage.
+- Totals: `<rs>` critical 65, authoritative 25, affirmative 22, neutral 10; `<q>` authoritative 39,
+  critical 28, affirmative 4, neutral 3.
+- `<edition>` and `<revisionDesc>` updated.
+
+# v2.2.0 — 2026-12-08
+
+Correction to the header of the TEI/XML edition of *Tattvasaṅgrahapañjikā* chapter 17.
+The Sanskrit text, the annotations and the schema are unchanged from v2.1.0.
+
+## Data (`data/TSP-17-tei-v2.2.0.xml`)
+
+- **Header**: the notes on the persons Uddyotakara and Bharga located the phrase
+  *bhargabhāradvājaprabhṛtayaḥ* in TSP1237; it stands in the commentary ad TS 1238–1241
+  (`<div xml:id="TSP1238_1239_1240_1241">`). Both notes now read TSP1238ff.
+- `<edition>` and `<revisionDesc>` updated.
+
 # v2.1.0 — 2026-12-05
 
 Second public release of the TEI/XML edition of *Tattvasaṅgrahapañjikā* chapter 17.
