@@ -1,6 +1,6 @@
 # TSP-17 · Tattvasaṅgrahapañjikā chapter 17 (*pratyakṣalakṣaṇaparīkṣā*)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24862639.svg)](https://doi.org/10.5281/zenodo.24862639)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25891376.svg)](https://doi.org/10.5281/zenodo.25891376)
 
 A TEI/XML encoding of the 17th chapter of Kamalaśīla's *Tattvasaṅgrahapañjikā*
 (kārikās 1212–1360). The encoding annotates the chapter's debate structure
@@ -112,10 +112,10 @@ the data file and its schema.
 
 If you use this data, please cite as:
 
-> Cho, Yulhui. (2026). *Tattvasaṅgrahapañjikā chapter 17
+> Cho, Yulhui. (2027). *Tattvasaṅgrahapañjikā chapter 17
 > (pratyakṣalakṣaṇaparīkṣā): TEI-Encoded Reference Dataset*
 > (Version 2.2.1) [Dataset]. Zenodo.
-> https://doi.org/10.5281/zenodo.24862639
+> https://doi.org/10.5281/zenodo.25891376
 
 A machine-readable [`CITATION.cff`](CITATION.cff) is included for automatic
 citation-metadata extraction (BibTeX, APA, RIS, etc.).

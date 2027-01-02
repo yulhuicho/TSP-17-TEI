@@ -14,7 +14,7 @@ authors:
 repository-code: 'https://github.com/yulhuicho/TSP-17-TEI'
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.24862639
+    value: 10.5281/zenodo.25891376
     description: Zenodo archive of the TEI XML and schema (this version)
 abstract: >-
   A TEI/XML encoding of the 17th chapter of
